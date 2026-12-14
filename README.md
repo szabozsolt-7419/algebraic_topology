@@ -9,6 +9,7 @@ A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, 
 - [1a–1b: Függvények, differenciálformák és vonalintegrálok](notes/01a-01b-path-integrals.md) – 1.1–1.9, szögforma, spirál, útfüggetlenség.
 - [1c: Egzaktság, Green tétele, Poincaré-lemma](notes/01c-exactness.md) – 1.10–1.13, alternatív bizonyítások.
 - [1.14: Lokális potenciálok összeragasztása](notes/01-14-gluing.md) – Čech-kohomológia, nyalábok, Mayer–Vietoris.
+- [1.15–1.16: Lokális potenciálok és folytonos utak](notes/01-15-01-16-local-integration.md) – induktív ragasztás, folytonos utak integrálja, homotópiainvariancia.
 - [Kitekintések: külső algebra, Stokes-tétel, fizika és kozmológia](notes/01-context.md).
 
 ## Jelölések
@@ -17,4 +18,4 @@ $U$ a sík nyílt részhalmaza, $\Omega^k(U)$ a sima $k$-formák tere. A könyv 
 
 ## Haladás
 
-2026-12-14: az 1.14. lemmáig. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
+2026-12-14: az 1.16. tételig. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
