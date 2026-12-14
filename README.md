@@ -1,0 +1,20 @@
+# Algebrai topológia – Fulton olvasónapló
+
+William Fulton: *Algebraic Topology: A First Course* című könyvéhez készült magyar nyelvű, folyamatosan bővíthető tanulási jegyzetek.
+
+A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, alternatív levezetések, ellenpéldák, motivációk és a későbbi matematikai kapcsolatok megértése. A jegyzetek a 2026. december 6–14. közötti beszélgetések szerkesztett feldolgozásai, nem szó szerinti chatátiratok. A könyv ábrái és oldalainak fotói nem szerepelnek.
+
+## Tartalom
+
+- [1a–1b: Függvények, differenciálformák és vonalintegrálok](notes/01a-01b-path-integrals.md) – 1.1–1.9, szögforma, spirál, útfüggetlenség.
+- [1c: Egzaktság, Green tétele, Poincaré-lemma](notes/01c-exactness.md) – 1.10–1.13, alternatív bizonyítások.
+- [1.14: Lokális potenciálok összeragasztása](notes/01-14-gluing.md) – Čech-kohomológia, nyalábok, Mayer–Vietoris.
+- [Kitekintések: külső algebra, Stokes-tétel, fizika és kozmológia](notes/01-context.md).
+
+## Jelölések
+
+$U$ a sík nyílt részhalmaza, $\Omega^k(U)$ a sima $k$-formák tere. A könyv $dx\,dy$ jelölése helyett gyakran $dx\wedge dy$ szerepel. A zárt forma külső deriváltja nulla; az egzakt forma egy alacsonyabb fokú forma külső deriváltja.
+
+## Haladás
+
+2026-12-14: az 1.14. lemmáig. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
