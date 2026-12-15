@@ -14,10 +14,12 @@ A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, 
 - [1.19–1.20: Zárófeladatok](notes/01-19-01-20-exercises.md) – n pontos általánosítás, szögformák felbontása, kivett szakasz, explicit potenciál és kohomológiai értelmezés.
 - [Kitekintések: külső algebra, Stokes-tétel, fizika és kozmológia](notes/01-context.md).
 
+- [2a: Szögfüggvények és forgásszámok](notes/02a-angle-functions-winding.md) – 2.1–2.4, előjeles ívhossz, komplex bizonyítás, egész értékű forgásszám, útemelés.
+
 ## Jelölések
 
 $U$ a sík nyílt részhalmaza, $\Omega^k(U)$ a sima $k$-formák tere. A könyv $dx\,dy$ jelölése helyett gyakran $dx\wedge dy$ szerepel. A zárt forma külső deriváltja nulla; az egzakt forma egy alacsonyabb fokú forma külső deriváltja.
 
 ## Haladás
 
-2026-12-15: az első fejezet befejezve, az 1.20. feladattal együtt. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
+2026-12-15: az első fejezet befejezve; a második fejezetben a 2.4. állításig jutottunk. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
