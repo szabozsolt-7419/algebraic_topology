@@ -2,7 +2,7 @@
 
 William Fulton: *Algebraic Topology: A First Course* című könyvéhez készült magyar nyelvű, folyamatosan bővíthető tanulási jegyzetek.
 
-A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, alternatív levezetések, ellenpéldák, motivációk és a későbbi matematikai kapcsolatok megértése. A jegyzetek a 2026. december 6–14. közötti beszélgetések szerkesztett feldolgozásai, nem szó szerinti chatátiratok. A könyv ábrái és oldalainak fotói nem szerepelnek.
+A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, alternatív levezetések, ellenpéldák, motivációk és a későbbi matematikai kapcsolatok megértése. A jegyzetek a 2026. december 6–15. közötti beszélgetések szerkesztett feldolgozásai, nem szó szerinti chatátiratok. A könyv ábrái és oldalainak fotói nem szerepelnek.
 
 ## Tartalom
 
@@ -10,6 +10,7 @@ A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, 
 - [1c: Egzaktság, Green tétele, Poincaré-lemma](notes/01c-exactness.md) – 1.10–1.13, alternatív bizonyítások.
 - [1.14: Lokális potenciálok összeragasztása](notes/01-14-gluing.md) – Čech-kohomológia, nyalábok, Mayer–Vietoris.
 - [1.15–1.16: Lokális potenciálok és folytonos utak](notes/01-15-01-16-local-integration.md) – induktív ragasztás, folytonos utak integrálja, homotópiainvariancia.
+- [1.17–1.18: Periódusok és kilyukasztott sík](notes/01-17-01-18-periods.md) – egypontos és kétpontos lemma, egyszerűbb ragasztási bizonyítás, szingularitások, általánosítás.
 - [Kitekintések: külső algebra, Stokes-tétel, fizika és kozmológia](notes/01-context.md).
 
 ## Jelölések
@@ -18,4 +19,4 @@ $U$ a sík nyílt részhalmaza, $\Omega^k(U)$ a sima $k$-formák tere. A könyv 
 
 ## Haladás
 
-2026-12-14: az 1.16. tételig. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
+2026-12-15: az 1.18. lemmáig. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
