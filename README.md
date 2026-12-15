@@ -11,6 +11,7 @@ A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, 
 - [1.14: Lokális potenciálok összeragasztása](notes/01-14-gluing.md) – Čech-kohomológia, nyalábok, Mayer–Vietoris.
 - [1.15–1.16: Lokális potenciálok és folytonos utak](notes/01-15-01-16-local-integration.md) – induktív ragasztás, folytonos utak integrálja, homotópiainvariancia.
 - [1.17–1.18: Periódusok és kilyukasztott sík](notes/01-17-01-18-periods.md) – egypontos és kétpontos lemma, egyszerűbb ragasztási bizonyítás, szingularitások, általánosítás.
+- [1.19–1.20: Zárófeladatok](notes/01-19-01-20-exercises.md) – n pontos általánosítás, szögformák felbontása, kivett szakasz, explicit potenciál és kohomológiai értelmezés.
 - [Kitekintések: külső algebra, Stokes-tétel, fizika és kozmológia](notes/01-context.md).
 
 ## Jelölések
@@ -19,4 +20,4 @@ $U$ a sík nyílt részhalmaza, $\Omega^k(U)$ a sima $k$-formák tere. A könyv 
 
 ## Haladás
 
-2026-12-15: az 1.18. lemmáig. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
+2026-12-15: az első fejezet befejezve, az 1.20. feladattal együtt. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
