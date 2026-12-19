@@ -2,7 +2,7 @@
 
 William Fulton: *Algebraic Topology: A First Course* című könyvéhez készült magyar nyelvű, folyamatosan bővíthető tanulási jegyzetek.
 
-A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, alternatív levezetések, ellenpéldák, motivációk és a későbbi matematikai kapcsolatok megértése. A jegyzetek a 2026. december 6–15. közötti beszélgetések szerkesztett feldolgozásai, nem szó szerinti chatátiratok. A könyv ábrái és oldalainak fotói nem szerepelnek.
+A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, alternatív levezetések, ellenpéldák, motivációk és a későbbi matematikai kapcsolatok megértése. A jegyzetek a 2026. december 6–19. közötti beszélgetések szerkesztett feldolgozásai, nem szó szerinti chatátiratok. A könyv ábrái és oldalainak fotói nem szerepelnek.
 
 ## Tartalom
 
@@ -14,7 +14,9 @@ A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, 
 - [1.19–1.20: Zárófeladatok](notes/01-19-01-20-exercises.md) – n pontos általánosítás, szögformák felbontása, kivett szakasz, explicit potenciál és kohomológiai értelmezés.
 - [Kitekintések: külső algebra, Stokes-tétel, fizika és kozmológia](notes/01-context.md).
 
-- [2a: Szögfüggvények és forgásszámok](notes/02a-angle-functions-winding.md) – 2.1–2.4, előjeles ívhossz, komplex bizonyítás, egész értékű forgásszám, útemelés.
+- [2a: Szögfüggvények és forgásszámok](notes/02a-angle-functions-winding.md) – 2.1–2.10, előjeles ívhossz, egész forgásszám, útemelés, fedőleképezés.
+
+- [2b: Átparaméterezés és sarkok simítása](notes/02b-reparametrization-smoothing.md) – 2.11–2.15, sima összefűzés, egzaktság és lokális Green-kritérium körlapokra is.
 
 ## Jelölések
 
@@ -22,4 +24,4 @@ $U$ a sík nyílt részhalmaza, $\Omega^k(U)$ a sima $k$-formák tere. A könyv 
 
 ## Haladás
 
-2026-12-15: az első fejezet befejezve; a második fejezetben a 2.4. állításig jutottunk. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
+2026-12-19: az első fejezet befejezve; a második fejezetben a 2.15. feladatig jutottunk. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
