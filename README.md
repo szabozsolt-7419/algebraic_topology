@@ -2,7 +2,7 @@
 
 William Fulton: *Algebraic Topology: A First Course* című könyvéhez készült magyar nyelvű, folyamatosan bővíthető tanulási jegyzetek.
 
-A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, alternatív levezetések, ellenpéldák, motivációk és a későbbi matematikai kapcsolatok megértése. A jegyzetek a 2026. december 6–19. közötti beszélgetések szerkesztett feldolgozásai, nem szó szerinti chatátiratok. A könyv ábrái és oldalainak fotói nem szerepelnek.
+A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, alternatív levezetések, ellenpéldák, motivációk és a későbbi matematikai kapcsolatok megértése. A jegyzetek a 2026. december 6–20. közötti beszélgetések szerkesztett feldolgozásai, nem szó szerinti chatátiratok. A könyv ábrái és oldalainak fotói nem szerepelnek.
 
 ## Tartalom
 
@@ -18,10 +18,13 @@ A cél nem a tankönyv reprodukálása, hanem a bizonyítások kiegészítése, 
 
 - [2b: Átparaméterezés és sarkok simítása](notes/02b-reparametrization-smoothing.md) – 2.11–2.15, sima összefűzés, egzaktság és lokális Green-kritérium körlapokra is.
 
+- [2b: Homotópia és zárt 1-formák](notes/02b-homotopy.md) – 2.16–2.19, analitikus és topológiai bizonyítás, szabad homotópia, forgásszám invarianciája.
+- [3a: Forgásszám folytonos utakra](notes/03a-continuous-winding.md) – 3.1–3.3, lokális szögágak, közös finomítás, folytonos útemelés.
+
 ## Jelölések
 
 $U$ a sík nyílt részhalmaza, $\Omega^k(U)$ a sima $k$-formák tere. A könyv $dx\,dy$ jelölése helyett gyakran $dx\wedge dy$ szerepel. A zárt forma külső deriváltja nulla; az egzakt forma egy alacsonyabb fokú forma külső deriváltja.
 
 ## Haladás
 
-2026-12-19: az első fejezet befejezve; a második fejezetben a 2.15. feladatig jutottunk. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
+2026-12-20: az első fejezet befejezve, a másodikból a 2.19. feladatig jutottunk. A 2c (vektormezők és folyadékáramlás) részt átmenetileg kihagytuk; a harmadik fejezetben a 3.3. gyakorlatig jutottunk. A magasabb szintű elméletekre vonatkozó részek előretekintések, nem a könyv ezen pontján már bizonyított eredmények.
